@@ -1,0 +1,10 @@
+/* ===========================
+    Ordinateur (min-width: 1024px)
+   =========================== */
+@media (min-width: 700px) {
+  body {
+    /* Styles pour desktop */
+  }
+}
+
+/*# sourceMappingURL=style_mq.css.map */

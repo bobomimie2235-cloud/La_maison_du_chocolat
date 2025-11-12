@@ -1,0 +1,181 @@
+@media (min-width: 600px) {
+
+/* =================== */
+/*       HEADER        */
+/* =================== */
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.container__logo__div {
+    display: flex;
+    align-items: center;
+}
+
+.nav__menu {
+    margin-top: 20px;
+}
+
+/* =================== */
+/*         MAIN        */
+/* =================== */
+
+/* ======================== */
+/*     SECTION CHOCOLAT     */
+/* ======================== */
+
+.container__section__button {
+    background-size: 950px 320px;
+    height: 60vh;
+}
+
+h1 {
+    font-size: 25px;
+}
+
+.container__section__button button {
+    padding: 2px 13px;
+    margin-top: 15px;
+}
+
+.container__section__button a {
+    font-size: 9px;
+
+}
+
+/* ======================== */
+/*     SECTION ICONES       */
+/* ======================== */
+
+.container__section__icones {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    height: 40vh;
+    margin: 0 15%;
+}
+
+.section__service {
+    padding: 0 5px;
+}
+
+.section__service img {
+    width: 40px;
+    height: 40px;
+}
+
+h2 {
+    font-size: 10px;
+    margin: 25px 0 0px 0;
+}
+
+.section__service p {
+    font-size: 6px;
+    margin: 15px 0 15px 0;
+}
+
+/* ======================== */
+/*       SECTION CARDS      */
+/* ======================== */
+
+.container__cards {
+    height: 50vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.div__cards__club {
+    width: 200px;
+    height: 30vh;
+}
+
+
+h3 {
+    font-size: 11px;
+}
+
+.separation__cards {
+    border: none;
+    height: 1px;
+    width: 60%;
+}
+
+.p__cards {
+    font-size: 5px;
+}
+
+.container__cards button {
+    border-radius: 2px;
+    margin: 5px 15px 0px 15px;
+    padding: 0px 0 2px 0;
+}
+
+.container__cards button a {
+    font-size: 7px;
+}
+
+.div__cards__actus {
+    background: url(/images/article-image-2.jpg) no-repeat center/cover;
+    width: 200px;
+    height: 30vh;
+    border-radius: 10px;
+}
+
+/* ======================== */
+/*       SECTION FORM       */
+/* ======================== */
+
+h4 {
+    font-size: 15px;
+    margin: 20px 0 0 0;
+}
+
+.separation__form {
+    height: 1px;
+    width: 40%;
+}
+
+.p__form {
+    font-size: 8px;
+    margin: 0 15%;
+}
+
+.container__form ul {
+    display: flex;
+    flex-direction: row;
+}
+
+.container__form li {
+    font-size: 9px;
+}
+
+input {
+    font-size: 9px;
+    margin: 0 10px;
+}
+
+.container__form button {
+    font-size: 9px;
+    font-weight: 600;
+    padding: 5px;
+}
+
+/* ======================== */
+/*      SECTION FOOTER      */
+/* ======================== */
+
+footer {
+    height: 30vh;
+}
+
+.p__footer {
+    font-size: 9px;
+}
+
+}
